@@ -1,0 +1,204 @@
+/* Navratri Theme Colors */
+:root {
+  --navratri-orange: #FF6B35;
+  --navratri-maroon: #8B0000;
+  --navratri-yellow: #FFD700;
+  --garba-gradient: linear-gradient(135deg, var(--navratri-orange), var(--navratri-maroon));
+}
+
+/* Enhanced Navigation Visibility */
+.bg-gradient-hero {
+  position: relative;
+}
+
+.bg-gradient-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6), transparent);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Make navigation elements appear above the gradient */
+.z-10 {
+  z-index: 15 !important;
+}
+
+/* Navigation Link Styles */
+.nav-link {
+  position: relative;
+  color: var(--navratri-orange);
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--navratri-yellow);
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background: var(--garba-gradient);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Navigation Button Base Styles */
+button[variant="outline"],
+.button-nav {
+  background: rgba(255, 107, 53, 0.2) !important;
+  color: var(--navratri-yellow) !important;
+  border: 2px solid var(--navratri-orange) !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  opacity: 0.95;
+  box-shadow: 0 2px 8px rgba(139, 0, 0, 0.2);
+  padding: 0.5rem 1rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.nav-button-base:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+  background: rgba(255, 107, 53, 0.4) !important;
+  border-color: var(--navratri-yellow) !important;
+  opacity: 1;
+}
+
+/* Navigation Button Positions */
+.button-nav {
+  position: absolute !important;
+  top: 1.5rem !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  z-index: 20 !important;
+}
+
+.button-nav-bottom {
+  background: rgba(255, 107, 53, 0.2) !important;
+  color: var(--navratri-yellow) !important;
+  border: 2px solid var(--navratri-orange) !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  opacity: 0.95;
+  box-shadow: 0 2px 8px rgba(139, 0, 0, 0.2);
+  padding: 0.5rem 1rem !important;
+  margin-top: 2rem !important;
+}
+
+/* Logo Hover Animation */
+.logo-container {
+  transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 8px var(--navratri-orange));
+}
+
+/* Navigation Buttons */
+.festive-button,
+button[variant="outline"],
+.button-nav,
+button[variant="glow"] {
+  background: rgba(255, 107, 53, 0.2) !important;
+  color: var(--navratri-yellow) !important;
+  border: 2px solid var(--navratri-orange) !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  opacity: 0.95;
+  box-shadow: 0 2px 8px rgba(139, 0, 0, 0.2);
+  padding: 0.5rem 1rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.festive-button:hover,
+button[variant="outline"]:hover,
+.button-nav:hover,
+button[variant="glow"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+  background: rgba(255, 107, 53, 0.4) !important;
+  border-color: var(--navratri-yellow) !important;
+  opacity: 1;
+}
+
+/* Button Icon Styles */
+.festive-button svg,
+button[variant="outline"] svg,
+.button-nav svg,
+button[variant="glow"] svg {
+  margin-right: 0.5rem;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Card Button Styles */
+button[variant="festive"] {
+  background: rgba(255, 107, 53, 0.2) !important;
+  color: var(--navratri-yellow) !important;
+  border: 2px solid var(--navratri-orange) !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  opacity: 0.95;
+  box-shadow: 0 2px 8px rgba(139, 0, 0, 0.2);
+}
+
+button[variant="festive"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+  background: rgba(255, 107, 53, 0.4) !important;
+  border-color: var(--navratri-yellow) !important;
+  opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav-link {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .logo-container img {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-link {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .logo-container img {
+    max-width: 100px;
+  }
+  
+  .nav-link::after {
+    height: 1.5px;
+  }
+}
